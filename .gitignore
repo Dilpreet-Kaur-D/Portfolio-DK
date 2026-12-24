@@ -1,0 +1,14 @@
+# Personal photos
+assets/images/
+images/
+photos/
+
+# Personal image files
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.heic
+
+# Sensitive files
+.env
