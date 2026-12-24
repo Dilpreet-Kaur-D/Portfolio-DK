@@ -11,11 +11,14 @@ and learning something new along the way.
 
 ---
 
-### Tech Stack
-HTML • CSS • JavaScript • React • Node.js • Git • GitHub
 
 ### Projects
 More than just code — little things I've built while learning.
 
 ### Find me around the web
-GitHub | LinkedIn | Portfolio
+
+[GitHub](https://github.com/dilpreet-kaur-d) • [LinkedIn](https://www.linkedin.com/in/dilpreet-kaur-7051b1287/) • [Portfolio](https://dilpreet-kaur-d.github.io/Portfolio-DK/)
+
+---
+
+*Keep learning. Keep building. Keep growing.* ✳
